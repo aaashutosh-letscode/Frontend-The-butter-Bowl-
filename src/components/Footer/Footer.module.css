@@ -1,0 +1,140 @@
+.footer {
+  background: var(--color-green);
+  color: var(--color-bg);
+  padding-top: var(--space-3xl);
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-2xl);
+  padding-bottom: var(--space-3xl);
+}
+
+.brandCol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.brandCol img {
+  filter: brightness(0) invert(1) sepia(1) saturate(3) hue-rotate(5deg);
+  opacity: 0.95;
+}
+
+.tagline {
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  font-style: italic;
+  color: var(--color-gold);
+}
+
+.cuisine {
+  font-size: 0.8125rem;
+  color: rgba(248, 243, 234, 0.7);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.social {
+  display: flex;
+  gap: var(--space-md);
+  margin-top: var(--space-sm);
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid rgba(248, 243, 234, 0.25);
+  border-radius: 50%;
+  color: var(--color-bg);
+  transition:
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    background var(--transition-fast);
+}
+
+.socialLink:hover {
+  border-color: var(--color-gold);
+  color: var(--color-gold);
+  background: rgba(230, 167, 0, 0.1);
+}
+
+.colTitle {
+  font-family: var(--font-body);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: var(--space-lg);
+}
+
+.linkList a,
+.contact a {
+  color: rgba(248, 243, 234, 0.85);
+  font-size: 0.9375rem;
+  transition: color var(--transition-fast);
+}
+
+.linkList a:hover,
+.contact a:hover {
+  color: var(--color-gold);
+}
+
+.linkList li + li,
+.contact p + a,
+.contact a + a {
+  margin-top: var(--space-sm);
+}
+
+.linkList li + li {
+  margin-top: var(--space-sm);
+}
+
+.hoursList li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.9375rem;
+  color: rgba(248, 243, 234, 0.85);
+  margin-bottom: var(--space-md);
+}
+
+.hoursList li span:last-child {
+  color: var(--color-bg);
+  font-weight: 500;
+}
+
+.contact {
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.contact p {
+  color: rgba(248, 243, 234, 0.85);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.bottom {
+  border-top: 1px solid rgba(248, 243, 234, 0.12);
+  padding-block: var(--space-lg);
+}
+
+.bottom p {
+  font-size: 0.8125rem;
+  color: rgba(248, 243, 234, 0.55);
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+    gap: var(--space-xl);
+  }
+}

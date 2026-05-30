@@ -1,0 +1,25 @@
+.logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.full {
+  height: 2.75rem;
+  width: auto;
+}
+
+.compact {
+  height: 2.25rem;
+  width: auto;
+}
+
+@media (min-width: 768px) {
+  .full {
+    height: 3rem;
+  }
+
+  .compact {
+    height: 2.5rem;
+  }
+}
